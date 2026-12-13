@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-12T21:42:12.853Z",
+ "generatedAt": "2026-12-13T20:59:29.500Z",
  "disclaimer": "Not financial advice. Historical indicators can fail. Past cycles do not guarantee future results.",
  "composite": {
-  "score": 23.46,
+  "score": 25.97,
   "regime": "Accumulation",
-  "valuation": 12.75,
-  "trend": 34.17,
+  "valuation": 16.91,
+  "trend": 35.03,
   "confidence": "High",
   "disagreement": null,
   "anchorsVersion": "1.0.0"
@@ -19,8 +19,8 @@
    "unit": "× 200WMA",
    "score": 0,
    "state": "bear",
-   "detail": "Price is -30.02% below the 200WMA ($68,521)",
-   "asOf": "2026-12-12",
+   "detail": "Price is -29.99% below the 200WMA ($68,521)",
+   "asOf": "2026-12-13",
    "estimated": false,
    "sourceNote": "Computed from blockchain.info daily price history"
   },
@@ -28,12 +28,12 @@
    "key": "mvrvZ",
    "name": "MVRV Z-Score",
    "group": "valuation",
-   "raw": -0.23,
+   "raw": -0.06,
    "unit": "z",
-   "score": 13.41,
+   "score": 21.98,
    "state": "bear",
-   "detail": "Z -0.23 (delayed reading -0.29 on 2026-12-05, adjusted for live price)",
-   "asOf": "2026-12-12",
+   "detail": "Z -0.06 (delayed reading -0.18 on 2026-12-06, adjusted for live price)",
+   "asOf": "2026-12-13",
    "estimated": true,
    "sourceNote": "BGeometrics free API (7-day delayed) + published live-price adjustment"
   },
@@ -41,12 +41,12 @@
    "key": "puell",
    "name": "Puell Multiple",
    "group": "valuation",
-   "raw": 0.6,
+   "raw": 0.67,
    "unit": "×",
-   "score": 24.85,
+   "score": 28.74,
    "state": "bear",
-   "detail": "Puell 0.6 (delayed 0.56 on 2026-12-05, price-adjusted)",
-   "asOf": "2026-12-12",
+   "detail": "Puell 0.67 (delayed 0.61 on 2026-12-06, price-adjusted)",
+   "asOf": "2026-12-13",
    "estimated": true,
    "sourceNote": "BGeometrics free API (7-day delayed) + published live-price adjustment"
   },
@@ -59,7 +59,7 @@
    "score": 29.37,
    "state": "bear",
    "detail": "Death cross active: 50-day SMA is 4.59% below the 200-day",
-   "asOf": "2026-12-12",
+   "asOf": "2026-12-13",
    "estimated": false,
    "sourceNote": "Computed from blockchain.info daily price history"
   },
@@ -72,7 +72,7 @@
    "score": 39.6,
    "state": "bear",
    "detail": "30-day hash-rate SMA is 2.31% below the 60-day",
-   "asOf": "2026-12-12",
+   "asOf": "2026-12-13",
    "estimated": false,
    "sourceNote": "Computed from blockchain.info hash-rate series"
   },
@@ -80,12 +80,12 @@
    "key": "dominance",
    "name": "Bitcoin Dominance",
    "group": "trend",
-   "raw": 54.44,
+   "raw": 55.26,
    "unit": "%",
-   "score": 31.17,
+   "score": 34.73,
    "state": "bear",
-   "detail": "54.44% dominance, -4.3 pts over 74 days (history building)",
-   "asOf": "2026-12-12",
+   "detail": "55.26% dominance, -3.49 pts over 75 days (history building)",
+   "asOf": "2026-12-13",
    "estimated": false,
    "sourceNote": "CoinGecko global market data (history accumulated by pipeline)"
   },
@@ -95,17 +95,17 @@
    "group": "trend",
    "raw": 7,
    "unit": "F&G",
-   "score": 36.53,
+   "score": 36.42,
    "state": "bear",
    "detail": "Fear & Greed 7, volume at 81th percentile of past year (30d avg $39B)",
-   "asOf": "2026-12-12",
+   "asOf": "2026-12-13",
    "estimated": false,
    "sourceNote": "alternative.me Fear & Greed + CoinGecko volume"
   }
  ],
  "deltas": {
-  "d1": 1.2100000000000009,
-  "d7": -2.8099999999999987
+  "d1": 2.509999999999998,
+  "d7": -1.6799999999999997
  },
  "attribution": [
   "MVRV Z-Score & Puell Multiple: BGeometrics (bitcoin-data.com), delayed free data with published live-price adjustment",
